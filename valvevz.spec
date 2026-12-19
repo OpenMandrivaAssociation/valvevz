@@ -4,7 +4,7 @@
 Summary:  Decompresses Valve's ".zip.vz" files
 Name:     valvevz
 Version:  1.0
-Release:  1
+Release:  2
 License:  GPLv3
 Group:    Archiving/Compression
 Url:      https://%{upstream}.github.io/%{name}
